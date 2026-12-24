@@ -1,0 +1,6 @@
+{
+  "name": "Retur Blister",
+  "description": "Aplikasi pencatatan reject blister, pemantauan sisa retur per vendor, foto catatan produksi, dan cetak surat jalan terhubung ke Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
